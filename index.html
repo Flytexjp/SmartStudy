@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>スマホでワーク</title>
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" href="icon.png">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="box">
+
+<h2>中２-１学期末テスト対策</h2>
+
+
+    <select id="csvSelect">
+<option value="eiken3_60days_300words.csv">英単語【01】</option>
+<option value="questions.csv">元素</option>
+<option value="social_01.csv">社会-01調査の手法</option>
+<option value="social_02.csv">社会-02地図記号</option>
+<option value="social_03.csv">社会-0３日本の地域的特色①</option>
+<option value="social_09.csv">社会-04日本の地域的特色②</option>
+<option value="social_10.csv">社会-05日本の地域的特色③</option>
+<option value="social_11.csv">社会-06日本の地域的特色④</option>
+<option value="social_12.csv">社会-07地域区分と都道府県名</option>
+<option value="social_00_01.csv">社会-06</option>
+<option value="social_04.csv">社会＿R1-歴史(武士の政権の成立)</option>
+<option value="social_05.csv">社会＿R2-歴史(まとめ①)</option>
+<option value="social_06.csv">社会＿R3-歴史(まとめ②)</option>
+<option value="social_07.csv">社会＿R4-歴史(まとめ③)</option>
+<option value="social_08.csv">社会＿R5-歴史(まとめ④)</option>
+<option value="science_01.csv">理科-01</option>
+<option value="science_02.csv">理科-02</option>
+<option value="science_03.csv">理科-03-分子</option>
+<option value="science_S01.csv">理科-化学式のコツ</option>
+<option value="music_01.csv">音楽-翼をください)</option>
+<option value="music_02.csv">音楽-夏の思い出)</option>
+<option value="music_03.csv">音楽-小フーガ)</option>
+<option value="eng_01.csv">英単語【未搭載】</option>
+<option value="language.csv">国語【未搭載】</option>
+<option value="333.csv">その他-03【未搭載】</option>
+<option value="444.csv">その他-04【未搭載】</option>
+<option value="555.csv">その他-05【未搭載】</option>
+</select>
+
+<button id="changeCsvBtn">
+科目変更
+</button>
+
+
+<div id="question">準備中...</div>
+
+<img id="questionImage"
+     style="max-width:100%;
+            display:none;
+            cursor:pointer;">
+
+<input type="text" id="answer">
+
+<button id="checkBtn">答え合わせ</button>
+<button id="nextBtn">次の問題</button>
+<button id="reviewBtn">
+ミス問題復習
+</button>
+
+<button id="weakBtn">
+苦手問題特訓
+</button>
+
+<div id="result"></div>
+<div id="score"></div>
+<div id="best"></div>
+
+<h3>苦手問題ランキング</h3>
+<div id="weak"></div>
+
+<h3>学習結果</h3>
+<div id="summary"></div>
+
+<h3>学習履歴</h3>
+<div id="history"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
